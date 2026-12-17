@@ -1,0 +1,28 @@
+
+DSA-Placement-Bootcamp/
+│
+├── README.md
+│
+├── Data-Structures/
+│   ├── Arrays/
+│   ├── Linked-Lists/
+│   ├── Stacks/
+│   ├── Queues/
+│   ├── Hash-Maps/
+│   ├── Trees/
+│   ├── Heaps/
+│   └── Graphs/
+│
+├── Algorithms/
+│   ├── Sorting/
+│   ├── Searching/
+│   ├── Greedy/
+│   └── Dijkstra/
+│
+├── Resume-Keyword-Analyzer/
+│   ├── resume_analyzer.py
+│   └── README.md
+│
+└── Problem-Solving/
+    ├── C++/
+    └── Python/
